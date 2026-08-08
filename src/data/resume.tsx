@@ -61,7 +61,7 @@ I focus on building scalable apps, improving user experience, and writing clean,
       },
       Instagram: {
         name: "Instagram",
-        url: "https://instagram.com/thefunnyintrovertttt/",
+        url: "https://instagram.com/thesargamsanjay/",
         icon: Icons.instagram,
 
         navbar: true,
