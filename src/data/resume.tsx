@@ -306,6 +306,29 @@ A simple, reliable ecosystem for faster and accessible healthcare.`,
   ],
   talks: [
   {
+    title: "Open LLM Flashcard Generator and Importer for AnkiDroid",
+    description: "Gave a lightning talk at the GSoC Mentor Summit 2026 about our AnkiDroid GSoC project — an open LLM-powered flashcard generator and importer built for AnkiDroid. My first time presenting at an international event, sharing it with mentors and open-source contributors from across the globe.",
+    date: "Nov 2026",
+    event: "GSoC Mentor Summit 2026",
+    location: "Munich, Germany",
+    thumbnail: "https://media.licdn.com/dms/image/v2/D4D22AQHvy2kpNbKnyw/feedshare-shrink_800/B4DaHmIt9bIcAg-/0/1794862408199?e=1797465600&v=beta&t=y8XVFMTWTgLk8_W2Zn10ESJRz7pV56QlDO6tu7pdgJI",
+    media: [
+      {
+        type: "linkedin",
+        url: "https://www.linkedin.com/posts/sanjaysargam_gsoc-opensource-ankidroid-ugcPost-7528198597323173890-pna5/",
+        label: "LinkedIn Post",
+        icon: <Icons.linkedin className="h-4 w-4" />
+      },
+      {
+        type: "x",
+        url: "https://x.com/sanjay__sargam/status/2122430209370825045",
+        label: "X Post",
+        icon: <Icons.x className="h-4 w-4" />
+      }
+    ],
+    tags: ["GSoC", "Lightning Talk", "AnkiDroid"]
+  },
+  {
     title: "Getting Started with Open Source",
     description: "Delivered a session on open source contribution fundamentals, helping students understand how to begin their journey, choose projects, and actively participate in developer communities.",
     date: "2025",
