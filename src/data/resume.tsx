@@ -81,10 +81,9 @@ I focus on building scalable apps, improving user experience, and writing clean,
       },
       email: {
         name: "Send Email",
-        url: "#",
+        url: "mailto:sargamsanjaykumar@gmail.com",
         icon: Icons.email,
-
-        navbar: false,
+        navbar: true,
       },
     },
   },
